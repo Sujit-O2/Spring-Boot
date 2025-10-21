@@ -1,0 +1,27 @@
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <bean id="Alian" class="org.example.Alian" autowire="byName">
+        <constructor-arg value="20"/>
+<!--        <property name="age" value="120"/>-->
+       <property name="laptop" ref="lap"/>
+<!--        <property name="comp" ref="lap"/>-->
+<!--        <property name="comp" ref="desk"/>-->
+<!--        <property name="comp" />-->
+    </bean>
+    <bean id="comp" class="org.example.laptop">
+
+    </bean>
+
+    <bean id="lap" class="org.example.laptop">
+
+    </bean>
+    <bean id="desk" class="org.example.desktop">
+
+    </bean>
+
+
+</beans>
